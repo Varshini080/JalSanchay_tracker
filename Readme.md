@@ -19,6 +19,7 @@ Household Days = Total Litres ÷ (4 persons × 135 L/day)
 
 
 **Project Structure**
+
 <img width="612" height="713" alt="image" src="https://github.com/user-attachments/assets/fdcee8fd-bc98-4c83-bb9f-add7808384c4" />
 
 
