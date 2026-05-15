@@ -19,27 +19,7 @@ Household Days = Total Litres ÷ (4 persons × 135 L/day)
 
 
 **Project Structure**
-app/src/main/
-├── java/com/jalsanchay/tracker/
-│   ├── MainActivity.kt
-│   ├── data/
-│   │   ├── RainfallEntry.kt       ← Room @Entity
-│   │   ├── RainfallDao.kt         ← Room @Dao (queries)
-│   │   └── AppDatabase.kt         ← Room @Database (singleton)
-│   ├── viewmodel/
-│   │   └── MainViewModel.kt       ← All calculations + LiveData
-│   └── ui/
-│       ├── setup/SetupFragment.kt
-│       ├── dashboard/DashboardFragment.kt
-│       ├── entry/DataEntryFragment.kt
-│       ├── report/MonthlyReportFragment.kt
-│       └── tips/TipsFragment.kt
-└── res/
-    ├── layout/                    ← XML screen designs
-    ├── navigation/nav_graph.xml   ← Screen flow
-    ├── menu/bottom_nav_menu.xml
-    ├── drawable/                  ← Water tank progress, icons
-    └── values/                    ← Colors, strings, themes
+<img width="612" height="713" alt="image" src="https://github.com/user-attachments/assets/fdcee8fd-bc98-4c83-bb9f-add7808384c4" />
 
 
 Setup Instructions
