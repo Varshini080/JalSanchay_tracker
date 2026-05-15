@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/navigation/nav_graph.xml -->
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/setupFragment">
+
+    <fragment
+        android:id="@+id/setupFragment"
+        android:name="com.jalsanchay.tracker.ui.setup.SetupFragment"
+        android:label="Setup">
+        <action
+            android:id="@+id/action_setup_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/setupFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.jalsanchay.tracker.ui.dashboard.DashboardFragment"
+        android:label="Dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_entry"
+            app:destination="@id/dataEntryFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_setup"
+            app:destination="@id/setupFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/dataEntryFragment"
+        android:name="com.jalsanchay.tracker.ui.entry.DataEntryFragment"
+        android:label="Log Rainfall">
+        <action
+            android:id="@+id/action_entry_to_dashboard"
+            app:destination="@id/dashboardFragment"
+            app:popUpTo="@id/dashboardFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/monthlyReportFragment"
+        android:name="com.jalsanchay.tracker.ui.report.MonthlyReportFragment"
+        android:label="Report" />
+
+    <fragment
+        android:id="@+id/tipsFragment"
+        android:name="com.jalsanchay.tracker.ui.tips.TipsFragment"
+        android:label="Tips" />
+
+</navigation>

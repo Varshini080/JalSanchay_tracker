@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/strings.xml -->
+<resources>
+    <string name="app_name">Jal-Sanchay</string>
+    <string name="nav_dashboard">Dashboard</string>
+    <string name="nav_entry">Log Rain</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_tips">Tips</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/values/colors.xml -->
+<resources>
+    <!-- Primary water theme -->
+    <color name="water_blue">#1565C0</color>
+    <color name="water_blue_light">#64B5F6</color>
+    <color name="water_blue_dark">#0D47A1</color>
+
+    <!-- Backgrounds -->
+    <color name="bg_dark">#0A0E1A</color>
+    <color name="surface_card">#111827</color>
+    <color name="bg_impact_box">#0D2137</color>
+
+    <!-- Accents -->
+    <color name="accent_teal">#26C6DA</color>
+    <color name="accent_amber">#FFB300</color>
+
+    <!-- Text -->
+    <color name="text_primary">#E8F4FD</color>
+    <color name="text_secondary">#90A4AE</color>
+    <color name="text_hint">#546E7A</color>
+
+    <!-- Bottom nav selector states -->
+    <color name="bottom_nav_active">#64B5F6</color>
+    <color name="bottom_nav_inactive">#546E7A</color>
+
+    <!-- For Material theme compatibility -->
+    <color name="purple_200">#1565C0</color>
+    <color name="purple_500">#0D47A1</color>
+    <color name="purple_700">#0A3D91</color>
+    <color name="teal_200">#26C6DA</color>
+    <color name="teal_700">#00838F</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- res/menu/bottom_nav_menu.xml -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/dashboardFragment"
+        android:icon="@drawable/ic_dashboard"
+        android:title="@string/nav_dashboard" />
+
+    <item
+        android:id="@+id/dataEntryFragment"
+        android:icon="@drawable/ic_add"
+        android:title="@string/nav_entry" />
+
+    <item
+        android:id="@+id/monthlyReportFragment"
+        android:icon="@drawable/ic_bar_chart"
+        android:title="@string/nav_report" />
+
+    <item
+        android:id="@+id/tipsFragment"
+        android:icon="@drawable/ic_lightbulb"
+        android:title="@string/nav_tips" />
+
+</menu>
